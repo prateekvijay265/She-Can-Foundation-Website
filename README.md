@@ -1,15 +1,12 @@
 <div align="center">
 
-# 🌟 She Can Foundation
-### *Empowering women, educating communities, transforming India — one life at a time.*
+[![She Can Foundation Banner](readme_banner.svg)](https://shecanfnd.netlify.app/)
+
+<br/>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-shecanfnd.netlify.app-E05A47?style=for-the-badge&logo=netlify&logoColor=white)](https://shecanfnd.netlify.app/)
 [![Status](https://img.shields.io/badge/Status-Production_Ready-16a34a?style=for-the-badge)]()
 [![Stack](https://img.shields.io/badge/Tech_Stack-Vanilla_HTML5_%7C_CSS3_%7C_JS-1e1810?style=for-the-badge)]()
-
-<br/>
-
-[![She Can Foundation Live Home Page Screenshot](screenshot_home.png)](https://shecanfnd.netlify.app/)
 
 </div>
 
@@ -30,15 +27,15 @@ The **She Can Foundation** website is a next-generation, highly technical, and v
 
 *   **🎬 Animated Banner & Hero Architecture**  
     The landing experience greets users with a dynamic, immersive hero section featuring staggered entrance animations (`data-anim="up"` / `fade`), parallax scroll tracking, and a floating interactive scroll wheel indicator.
-*   **🎨 Custom AI-Themed Hero Banner**  
-    A fusion of human-centric storytelling and modern, cutting-edge AI-inspired design philosophy. The hero blends high-contrast silhouettes, rich photography, and warm architectural lighting with dynamic typography to instantly captivate visitors.
+*   **🎨 Custom Modern Glassmorphic Hero Banner**  
+    A fusion of human-centric storytelling and modern, cutting-edge design philosophy. The hero blends high-contrast silhouettes, rich photography, and warm architectural lighting with dynamic typography to instantly captivate visitors.
 *   **✨ Animated Typing Effect**  
     Powered by custom Vanilla JavaScript (`#typedText`), the hero headline dynamically cycles through powerful action verbs (`Teaches.`, `Heals.`, `Unites.`, `Rises.`, `Can.`) with realistic human typing pauses, backspacing intervals, and cursor blinking.
 *   **🌌 Glassmorphism Design System**  
     Extensive use of modern frosted-glass UI (`backdrop-filter: blur(20px) saturate(1.5)`). As the user scrolls past the hero banner, the sticky header transforms seamlessly from crystal transparent to a translucent, frosted glass surface (`rgba(250, 247, 242, 0.88)`) with subtle drop shadows and crisp borders.
 *   **⚡ Animated SVG Section Dividers & Micro-Interactions**  
     Clean, fluid section transitions between light (`--cream`), warm (`--sand`), and dark (`--bark`) sections. Includes custom animated SVG icons, rotating FAQ accordion arrows (`rotate(45deg)`), expanding stat progress bars, and directional view triggers.
-*   **🎭 AI-Themed & Earthy Modern Color Palette**  
+*   **🎭 Curated High-Contrast Modern Color Palette**  
     A meticulously curated, high-contrast HSL/RGB color token system designed to convey hope, dignity, and premium technology:
     *   `--clay` / `--clay-dark` (`#E05A47`): Vibrant, energetic terracotta highlight.
     *   `--bark` / `--bark-mid` (`#1E1810`): Sleek, deep organic dark mode contrast.
