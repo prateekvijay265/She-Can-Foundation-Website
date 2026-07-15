@@ -9,7 +9,7 @@
 
 <br/>
 
-[![She Can Foundation Hero Banner](hero_banner.png)](https://shecanfnd.netlify.app/)
+[![She Can Foundation Live Home Page Screenshot](screenshot_home.png)](https://shecanfnd.netlify.app/)
 
 </div>
 
@@ -51,18 +51,17 @@ The **She Can Foundation** website is a next-generation, highly technical, and v
 
 Here are actual screen captures and visual sections featured across the She Can Foundation platform:
 
-### 🏙️ Community & Outreach Experience
-![Community Outreach Hero](hero_community.png)
+### 🏠 Home Page & Animated Hero Banner
+![She Can Foundation Home Page Screenshot](screenshot_home.png)
 
 ### 📚 Period Power & Educational Campaigns
-![Period Power Campaign](campaign_edu.png)
+![Period Power Campaign Page Screenshot](screenshot_campaign.png)
 
-### 👥 Real Field Operations & Photo Mosaic
-<div align="center">
-  <img src="img_community.jpg" width="31%" alt="Women Village Drive" />
-  <img src="img_teaching.jpg" width="31%" alt="Open-Air Classroom" />
-  <img src="img_shelter.jpg" width="31%" alt="Shelter Food Distribution" />
-</div>
+### ❤️ Impact & Donation Tiers
+![Donate & Support Page Screenshot](screenshot_donate.png)
+
+### 🖼️ Real Field Operations Gallery
+![Real Field Operations Gallery Screenshot](screenshot_gallery.png)
 
 ---
 
